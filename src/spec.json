@@ -1,0 +1,269 @@
+{
+  "title": "Catalogo dei corsi di formazione",
+  "description": "Esplora i corsi interni, consulta le sessioni in programma e gestisci le iscrizioni.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "catalogo-corsi",
+      "title": "Catalogo corsi",
+      "description": "Corsi disponibili, con docente, date e posti residui.",
+      "metrics": [
+        {
+          "label": "Corsi attivi",
+          "value": "8"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "47"
+        }
+      ],
+      "columns": [
+        "Corso",
+        "Categoria",
+        "Docente",
+        "Prossima data",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "Comunicazione chiara",
+          "Competenze trasversali",
+          "Lumo Riva",
+          "12/06/2026",
+          "8"
+        ],
+        [
+          "Dati per le decisioni",
+          "Competenze digitali",
+          "Vela Neri",
+          "13/06/2026",
+          "5"
+        ],
+        [
+          "Accoglienza inclusiva",
+          "Servizi interni",
+          "Nubi Serra",
+          "15/06/2026",
+          "7"
+        ],
+        [
+          "Scrittura amministrativa",
+          "Competenze trasversali",
+          "Timo Valli",
+          "16/06/2026",
+          "4"
+        ],
+        [
+          "Strumenti collaborativi",
+          "Competenze digitali",
+          "Mira Lume",
+          "18/06/2026",
+          "6"
+        ],
+        [
+          "Gestione dei progetti",
+          "Organizzazione",
+          "Enea Sori",
+          "19/06/2026",
+          "3"
+        ],
+        [
+          "Sicurezza informativa",
+          "Competenze digitali",
+          "Leda Nubi",
+          "22/06/2026",
+          "9"
+        ],
+        [
+          "Facilitare le riunioni",
+          "Organizzazione",
+          "Rivo Tesa",
+          "24/06/2026",
+          "5"
+        ]
+      ],
+      "form": [
+        "Corso",
+        "Categoria",
+        "Docente",
+        "Prossima data",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "calendario-sessioni",
+      "title": "Sessioni in programma",
+      "description": "Calendario delle sessioni formative organizzate dalla Scuola interna Lume.",
+      "metrics": [
+        {
+          "label": "Sessioni in calendario",
+          "value": "8"
+        },
+        {
+          "label": "Posti complessivi",
+          "value": "47"
+        }
+      ],
+      "columns": [
+        "Sessione",
+        "Corso",
+        "Data",
+        "Orario",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "Comunicazione chiara · gruppo A",
+          "Comunicazione chiara",
+          "12/06/2026",
+          "09:00–12:00",
+          "8"
+        ],
+        [
+          "Dati per le decisioni · gruppo A",
+          "Dati per le decisioni",
+          "13/06/2026",
+          "09:30–12:30",
+          "5"
+        ],
+        [
+          "Accoglienza inclusiva · gruppo A",
+          "Accoglienza inclusiva",
+          "15/06/2026",
+          "10:00–13:00",
+          "7"
+        ],
+        [
+          "Scrittura amministrativa · gruppo A",
+          "Scrittura amministrativa",
+          "16/06/2026",
+          "09:00–12:00",
+          "4"
+        ],
+        [
+          "Strumenti collaborativi · gruppo A",
+          "Strumenti collaborativi",
+          "18/06/2026",
+          "14:00–17:00",
+          "6"
+        ],
+        [
+          "Gestione dei progetti · gruppo A",
+          "Gestione dei progetti",
+          "19/06/2026",
+          "09:30–12:30",
+          "3"
+        ],
+        [
+          "Sicurezza informativa · gruppo A",
+          "Sicurezza informativa",
+          "22/06/2026",
+          "09:00–12:00",
+          "9"
+        ],
+        [
+          "Facilitare le riunioni · gruppo A",
+          "Facilitare le riunioni",
+          "24/06/2026",
+          "10:00–13:00",
+          "5"
+        ]
+      ],
+      "form": [
+        "Sessione",
+        "Corso",
+        "Data",
+        "Orario",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "iscrizioni-corsi",
+      "title": "Iscrizioni",
+      "description": "Consulta le iscrizioni e verifica lo stato dei posti per ogni sessione.",
+      "metrics": [
+        {
+          "label": "Iscrizioni registrate",
+          "value": "8"
+        },
+        {
+          "label": "In attesa",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Iscrizione",
+        "Corso",
+        "Partecipante",
+        "Data",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "IS-2601",
+          "Comunicazione chiara",
+          "Lumo Feri",
+          "03/06/2026",
+          "Confermata"
+        ],
+        [
+          "IS-2602",
+          "Dati per le decisioni",
+          "Vela Turi",
+          "03/06/2026",
+          "Confermata"
+        ],
+        [
+          "IS-2603",
+          "Accoglienza inclusiva",
+          "Nubi Reni",
+          "04/06/2026",
+          "In attesa"
+        ],
+        [
+          "IS-2604",
+          "Scrittura amministrativa",
+          "Timo Lari",
+          "04/06/2026",
+          "Confermata"
+        ],
+        [
+          "IS-2605",
+          "Strumenti collaborativi",
+          "Mira Savi",
+          "05/06/2026",
+          "Confermata"
+        ],
+        [
+          "IS-2606",
+          "Gestione dei progetti",
+          "Enea Lomi",
+          "05/06/2026",
+          "In attesa"
+        ],
+        [
+          "IS-2607",
+          "Sicurezza informativa",
+          "Leda Vori",
+          "06/06/2026",
+          "Confermata"
+        ],
+        [
+          "IS-2608",
+          "Facilitare le riunioni",
+          "Rivo Neri",
+          "06/06/2026",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Iscrizione",
+        "Corso",
+        "Partecipante",
+        "Data",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
